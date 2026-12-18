@@ -14,3 +14,5 @@ __pycache__/
 **/lab_logs/alerts_summary.txt
 **/lab_logs/filtered_alerts.txt
 **/lab_logs/severity_summary.txt
+**/lab_logs/parsed_severity_summary.txt
+

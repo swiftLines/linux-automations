@@ -1,0 +1,6 @@
+2026-12-18 09:00:00 INFO Application started
+2026-12-18 09:05:00 ERROR Database connection failed
+2026-12-18 09:10:00 WARNING High CPU utilization
+2026-12-18 09:15:00 INFO Previous ERROR resolved
+2026-12-18 09:20:00 CRITICAL Storage unavailable
+2026-12-18 09:25:00 ERROR Backup failed
